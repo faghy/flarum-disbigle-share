@@ -7,7 +7,7 @@ import Button from 'flarum/common/components/Button';
 /** Opens Disbigle's composer with the given title and link, in a new tab. */
 export function shareOnDisbigle(title, url) {
   const server = app.forum.attribute('disbigleShareServer') || 'https://app.disbigle.com';
-  const text = title ? `${title}\n\n${url}` : url;
+  const text = title ? `${title} ${url}` : url;
   window.open(`${server}/share?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
 }
 

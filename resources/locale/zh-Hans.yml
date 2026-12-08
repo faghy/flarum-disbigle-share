@@ -1,0 +1,6 @@
+faghy-disbigle-share:
+  forum:
+    share_button: "分享到 Disbigle"
+  admin:
+    server_label: "Disbigle 服务器"
+    server_help: "成员发布分享内容的地方。除非你有自己的 Disbigle 服务器，否则请保持不变。"

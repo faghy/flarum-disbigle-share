@@ -1,0 +1,6 @@
+faghy-disbigle-share:
+  forum:
+    share_button: "Condividi su Disbigle"
+  admin:
+    server_label: "Server Disbigle"
+    server_help: "Dove gli utenti pubblicano ciò che condividono. Lascialo così, a meno che tu non abbia un tuo server Disbigle."

@@ -1,0 +1,35 @@
+{
+    "name": "faghy/flarum-disbigle-share",
+    "description": "Adds a \"Share on Disbigle\" button to discussions and posts, so members can post them on Disbigle, the social network that connects Mastodon, diaspora* and Bluesky.",
+    "keywords": ["flarum", "share", "disbigle", "fediverse", "mastodon", "diaspora"],
+    "type": "flarum-extension",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://disbigle.com",
+    "support": {
+        "issues": "https://github.com/faghy/flarum-disbigle-share/issues",
+        "source": "https://github.com/faghy/flarum-disbigle-share"
+    },
+    "funding": [
+        {"type": "liberapay", "url": "https://liberapay.com/faghy"}
+    ],
+    "authors": [
+        {"name": "Disbigle", "homepage": "https://disbigle.com"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "flarum/core": "^2.0"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Share on Disbigle",
+            "category": "feature",
+            "icon": {
+                "image": "resources/logo.svg",
+                "backgroundColor": "#fff1eb",
+                "backgroundSize": "70%",
+                "backgroundRepeat": "no-repeat",
+                "backgroundPosition": "center"
+            }
+        }
+    }
+}

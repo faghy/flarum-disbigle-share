@@ -1,0 +1,4 @@
+js/src export-ignore
+js/node_modules export-ignore
+.git* export-ignore
+js/dist/*.js -diff
